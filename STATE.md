@@ -20,7 +20,6 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-load-more` prints only the plugin name, apart from the npm advisories above.
 - `composer install && composer stan` reports no errors.
 - No automated tests. By hand on a Mai Engine site: a Mai Post Grid with the `mai-grid-load-more` class shows a Load More button, and clicking it appends the next page (12 to 24 entries with defaults and 24 posts).
 
