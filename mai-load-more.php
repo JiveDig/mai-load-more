@@ -19,6 +19,16 @@ defined( 'ABSPATH' ) || exit;
 // Must be at the top of the file.
 use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.2',
+		'Mai Load More'
+	)
+) {
+	return;
+}
+
 // Classes.
 require_once __DIR__ . '/classes/class-load-more.php';
 require_once __DIR__ . '/classes/class-ajax.php';
