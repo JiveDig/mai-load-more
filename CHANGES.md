@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.6 (2026-12-31)
+
+* Fixed: On PHP older than 8.2 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.
+
 ## 0.4.5 (2026-12-09)
 
 * Changed: Rebuilt the script with `@wordpress/scripts` 37. It is now minified and ships without a source map.

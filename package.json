@@ -8,6 +8,6 @@
 		"packages-update": "wp-scripts packages-update"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^37.3.0"
+		"@wordpress/scripts": "^38.0.1"
 	}
 }

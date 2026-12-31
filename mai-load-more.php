@@ -4,9 +4,10 @@
  * Plugin Name:       Mai Load More
  * Plugin URI:        https://bizbudding.com
  * Description:       Load more posts functionality for Mai Theme.
- * Version:           0.4.5
+ * Version:           0.4.6
  * Requires PHP:      8.2
  * Requires at least: 6.8
+ * Tested up to:      7.2
  *
  * Author:            BizBudding
  * Author URI:        https://bizbudding.com
@@ -18,6 +19,16 @@ defined( 'ABSPATH' ) || exit;
 
 // Must be at the top of the file.
 use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
+
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.2',
+		'Mai Load More'
+	)
+) {
+	return;
+}
 
 // Classes.
 require_once __DIR__ . '/classes/class-load-more.php';
